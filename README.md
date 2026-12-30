@@ -30,6 +30,73 @@ Tic Tac Toe is a simple console-based game developed using Core Java. It allows 
 - Methods
 - Arrays
 
+
+## 🎮 Sample Outputs
+
+### 🏆 Player X Wins
+
+```text
+===== TIC TAC TOE =====
+Now your Game id started!!
+
+ X | X | X
+---+---+---
+ O | O |  
+---+---+---
+   |   |  
+
+🎉 Player X wins!
+```
+
+### 🤝 Game Draw
+
+```text
+ X | O | X
+---+---+---
+ X | O | O
+---+---+---
+ O | X | X
+
+Game Draw!
+```
+
+### ⚠️ Invalid Position
+
+```text
+Player X, enter position (1-9):
+12
+Invalid position! Try again.
+```
+
+### ⚠️ Position Already Occupied
+
+```text
+Player O, enter position (1-9):
+1
+Position already occupied! Try again.
+```
+
+## 🧠 Java Concepts Used
+
+- Classes and Objects
+- Static Variables and Methods
+- Arrays
+- Loops
+- Conditional Statements
+- Methods
+- Boolean Return Types
+- Scanner Class
+- Input Validation
+- Game Logic
+
+## 👩‍💻 Developer
+
+**Chandra Kavya Arudra**
+
+Java Developer | B.Tech Graduate
+
+[GitHub Profile](https://github.com/chandrakavyaarudra-ctrl)
+
 ## 👩‍💻 Developed By
 **Chandra Kavya Arudra**
 
